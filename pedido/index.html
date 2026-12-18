@@ -11,6 +11,22 @@ iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
 </style>
 </head>
 <body>
-<iframe src="https://script.google.com/macros/s/AKfycbwBxadPMLej4xGC6TPLygeKljjVmQNc8Z7CZJDpaKSISMD0vN11xLn-u5gJTbGlKCQYng/exec" title="Pedido de equipos · TRONADOR" allow="clipboard-write"></iframe>
+<iframe id="app" src="https://script.google.com/macros/s/AKfycbwBxadPMLej4xGC6TPLygeKljjVmQNc8Z7CZJDpaKSISMD0vN11xLn-u5gJTbGlKCQYng/exec" title="Pedido de equipos · FZERO Rental" allow="clipboard-write"></iframe>
+<script>
+  // El formulario vive en un iframe de Google y los navegadores borran su almacenamiento.
+  // Guardamos acá el token de sesión (first-party) y se lo pasamos cuando lo pide.
+  var K = 'tronador_sesion';
+  var app = document.getElementById('app');
+  addEventListener('message', function (e) {
+    var d = e.data;
+    if (!d || !d.tron) return;
+    if (e.source !== app.contentWindow) return;   // solo nuestro formulario
+    try {
+      if (d.tron === 'getToken') e.source.postMessage({ tron: 'token', token: localStorage.getItem(K) || '' }, '*');
+      else if (d.tron === 'setToken') localStorage.setItem(K, d.token || '');
+      else if (d.tron === 'delToken') localStorage.removeItem(K);
+    } catch (x) {}
+  });
+</script>
 </body>
 </html>
