@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FZERO · Rental de equipos</title>
-<meta name="claude:search" content="Landing mobile first de FZERO S.R.L. (TRONADOR), rental de equipos de cámara, luces y grip en Buenos Aires para rentals y productoras. Cabecera negra con claqueta, botón rojo para hacer el pedido online, cuatro pasos, nueve categorías de equipos y datos de contacto.">
+<meta name="claude:search" content="Landing mobile first de FZERO S.R.L. (TRONADOR), rental de equipos de cámara, luces y grip en Buenos Aires para rentals y productoras. Modo oscuro con claqueta en la cabecera, botón violeta para hacer el pedido online, cuatro pasos, nueve categorías de equipos y datos de contacto.">
 <meta name="description" content="FZERO S.R.L. Rental de equipos de cámara, luces y grip en Buenos Aires, para rentals y productoras. Pedí online y te confirmamos por mail.">
 <style>
-  :root{--ink:#111;--bg:#fff;--soft:#f6f6f6;--line:#e2e2e2;--muted:#555;--red:#e4002b}
+  :root{--bg:#0f1117;--panel:#161a22;--card:#1b1f29;--line:#262b37;--text:#f2f3f5;--muted:#9aa1ad;--hint:#7d8491;--accent:#7f8cff}
   *{box-sizing:border-box}
-  html,body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
+  html,body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
   .wrap{max-width:560px;margin:0 auto;padding:0 20px}
   h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.02em}
-  h2{font-size:26px;font-weight:900;padding-bottom:10px;border-bottom:3px solid var(--ink);margin-bottom:16px}
+  h2{font-size:26px;font-weight:900;padding-bottom:10px;border-bottom:2px solid var(--line);margin-bottom:16px}
   section{padding:40px 0}
-  .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:var(--red);color:#fff;font-weight:800;font-size:17px;padding:17px 22px;border-radius:8px;text-decoration:none}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:var(--accent);color:#0f1117;font-weight:800;font-size:17px;padding:17px 22px;border-radius:12px;text-decoration:none}
   .btn:active{transform:scale(.98)}
   .btn svg{width:20px;height:20px}
   @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -23,14 +23,14 @@
 <body>
 
 <style>
-  .hero{background:var(--ink);color:#fff;padding:0 0 36px}
-  .clap{height:28px;background:repeating-linear-gradient(-55deg,#fff 0 22px,var(--ink) 22px 44px)}
-  .kicker{font-size:13px;font-weight:700;letter-spacing:.02em;color:#ddd;margin:28px 0 14px}
-  .kicker b{color:#fff}
+  .hero{background:var(--panel);border-bottom:1px solid var(--line);padding:0 0 36px}
+  .clap{height:28px;background:repeating-linear-gradient(-55deg,var(--accent) 0 22px,var(--bg) 22px 44px)}
+  .kicker{font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--muted);margin:28px 0 14px}
+  .kicker b{color:var(--text)}
   .hero h1{font-size:40px;font-weight:900}
-  .hero p{color:#ccc;font-size:17px;margin:14px 0 24px}
-  .meta{font-size:14px;color:#ccc;margin-top:16px}
-  .meta b{color:#fff}
+  .hero p{color:var(--muted);font-size:17px;margin:14px 0 24px}
+  .meta{font-size:14px;color:var(--muted);margin-top:16px}
+  .meta b{color:var(--text)}
   @media (min-width:600px){.hero h1{font-size:48px}}
 </style>
 <header class="hero">
@@ -39,8 +39,8 @@
     <div class="kicker"><b>FZERO S.R.L.</b> · Rental de equipos · Buenos Aires</div>
     <h1>Cámaras, luces y grip para tu rodaje</h1>
     <p>Equipos propios, revisados y listos para salir. Para rentals y productoras.</p>
-    <a class="btn" href="https://lisandrojm.github.io/pedidos-tronador/pedido/">Hacer pedido<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-    <p style="color:#ccc;font-size:14px;margin:12px 0 0;text-align:center">También sirve para pedir presupuesto.</p>
+    <a class="btn" href="https://lisandrojm.github.io/pedidos-tronador/pedido/">Hacer pedido<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    <p style="color:var(--hint);font-size:14px;margin:12px 0 0;text-align:center">También sirve para pedir presupuesto.</p>
     <div class="meta"><b>40</b> equipos · <b>9</b> categorías · Retiro en <b>Av. Ruiz Huidobro 4365, CABA</b></div>
   </div>
 </header>
@@ -48,7 +48,7 @@
 <style>
   .steps ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
   .steps li{display:flex;gap:14px;align-items:flex-start}
-  .steps .n{flex:0 0 32px;height:32px;border-radius:8px;background:var(--ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .steps .n{flex:0 0 32px;height:32px;border-radius:8px;background:rgba(127,140,255,.14);color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center}
   .steps h3{font-size:17px;font-weight:800}
   .steps p{margin:2px 0 0;color:var(--muted);font-size:15px}
 </style>
@@ -63,9 +63,9 @@
 </div></section>
 
 <style>
-  .cats{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .cats{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .cats ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .cats li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px}
+  .cats li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
   .cats h3{font-size:16px;font-weight:800;margin-bottom:3px}
   .cats p{margin:0;color:var(--muted);font-size:14px}
   .cats .nota{margin:14px 0 0;color:var(--muted);font-size:14px}
@@ -90,15 +90,15 @@
   .cta{text-align:center}
   .cta h2{border:0;padding:0;margin-bottom:8px}
   .cta p{color:var(--muted);margin:0 0 20px}
-  .wa{display:block;margin-top:14px;color:var(--ink);font-weight:700;text-decoration:none;font-size:16px}
-  .wa span{color:var(--red)}
-  footer{background:var(--ink);color:#bbb;padding:22px 0;font-size:13px;text-align:center}
-  footer b{color:#fff}
+  .wa{display:block;margin-top:14px;color:var(--muted);font-weight:700;text-decoration:none;font-size:16px}
+  .wa span{color:var(--accent)}
+  footer{background:var(--panel);border-top:1px solid var(--line);color:var(--hint);padding:22px 0;font-size:13px;text-align:center}
+  footer b{color:var(--muted)}
 </style>
 <section class="cta"><div class="wrap">
   <h2>¿Armamos tu pedido?</h2>
   <p>Elegí los equipos, poné las fechas y mirá el presupuesto antes de enviar.</p>
-  <a class="btn" href="https://lisandrojm.github.io/pedidos-tronador/pedido/">Hacer pedido<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+  <a class="btn" href="https://lisandrojm.github.io/pedidos-tronador/pedido/">Hacer pedido<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
   <a class="wa" href="https://wa.me/5491155813637">o por WhatsApp: <span>11 5581-3637</span></a>
 </div></section>
 
