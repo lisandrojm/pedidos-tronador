@@ -38,7 +38,7 @@
 <section><div class="wrap">
   <h1>Cámaras, luces y grip para tu rodaje</h1>
   <p class="sub">Equipos propios, revisados y listos para salir. Para rentals y productoras.</p>
-  <a class="btn" href="https://lisandrojm.github.io/pedidos-tronador/pedido/">Pedir presupuesto o hacer pedido<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+  <a class="btn" href="https://lisandrojm.github.io/pedidos-tronador/pedido/">Pedir presupuesto<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
 </div></section>
 
 <style>
@@ -73,13 +73,13 @@
   <h2>Qué tenemos</h2>
   <p class="sub">Tocá una categoría para ver los equipos.</p>
   <ul id="cats"></ul>
-  <a class="btn cta" href="https://lisandrojm.github.io/pedidos-tronador/pedido/">Pedir presupuesto o hacer pedido<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+  <a class="btn cta" href="https://lisandrojm.github.io/pedidos-tronador/pedido/">Pedir presupuesto<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
 </div></section>
 
 <style>
-  .ov{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:7;display:none;align-items:flex-end;justify-content:center}
+  .ov{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:7;display:none;align-items:center;justify-content:center;padding:20px}
   .ov.show{display:flex}
-  .sheet{background:var(--panel);border:1px solid var(--line);border-radius:18px 18px 0 0;width:100%;max-width:560px;max-height:92vh;display:flex;flex-direction:column}
+  .sheet{background:var(--panel);border:1px solid var(--line);border-radius:18px;width:100%;max-width:560px;max-height:86vh;display:flex;flex-direction:column;overflow:hidden}
   .sheet .hd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 20px;border-bottom:1px solid var(--line)}
   .sheet .hd h2{margin:0;font-size:20px}
   .sheet .x{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);display:grid;place-items:center;cursor:pointer;flex:none}
@@ -91,13 +91,13 @@
   .prod .ph.none{background:var(--panel);color:var(--hint);font-size:11px}
   .prod h3{font-size:15px;font-weight:700;margin-bottom:4px}
   .prod p{margin:0;color:var(--muted);font-size:13px;line-height:1.4}
-  .sheet .ft{padding:12px 20px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:rgba(15,17,23,.92)}
+  .sheet .ft{padding:12px 20px;border-top:1px solid var(--line);background:rgba(15,17,23,.92)}
 </style>
 <div class="ov" id="ov">
   <div class="sheet" role="dialog" aria-modal="true">
     <div class="hd"><h2 id="ovT"></h2><button class="x" id="ovX" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button></div>
     <div class="body" id="ovB"></div>
-    <div class="ft"><a class="btn" href="https://lisandrojm.github.io/pedidos-tronador/pedido/">Pedir presupuesto o hacer pedido<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
+    <div class="ft"><a class="btn" href="https://lisandrojm.github.io/pedidos-tronador/pedido/">Pedir presupuesto<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
   </div>
 </div>
 
