@@ -15,8 +15,6 @@
   h1,h2,h3{margin:0;letter-spacing:-.02em;line-height:1.15}
   h1{font-size:24px;margin:0 0 6px}
   h2{font-size:24px;margin:0 0 6px}
-  h2.cl{display:flex;align-items:center;gap:12px}
-  h2.cl:after{content:"";flex:1;height:12px;border-radius:3px;background:repeating-linear-gradient(-55deg,var(--line) 0 9px,transparent 9px 18px)}
   .sub{color:var(--muted);margin:0 0 18px;font-size:15px}
   section{padding:22px 0}
   .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:12px;padding:16px;font-size:16px;font-weight:700;background:var(--accent);color:#0f1117;text-decoration:none;line-height:1}
@@ -24,6 +22,7 @@
   .btn svg{width:20px;height:20px}
   .group{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+  .clap{height:14px;background:repeating-linear-gradient(-55deg,var(--accent) 0 12px,var(--bg) 12px 24px)}
 </style>
 </head>
 <body id="top">
@@ -37,6 +36,7 @@
   <div class="brand">FZERO Rental</div>
 </div></header>
 
+<div class="clap"></div>
 <section><div class="wrap">
   <h1>Cámaras, luces y grip para tu rodaje</h1>
   <p class="sub">Equipos propios, revisados y listos para salir. Para rentals y productoras.</p>
@@ -51,7 +51,7 @@
   .steps p{margin:2px 0 0;color:var(--muted);font-size:14px}
 </style>
 <section class="steps"><div class="wrap">
-  <h2 class="cl">Cómo funciona</h2>
+  <h2>Cómo funciona</h2>
   <p class="sub">Un solo formulario, en cuatro pasos.</p>
   <div class="group">
     <div class="row"><span class="n">1</span><div><h3>Ingresás con tu mail</h3><p>Sin contraseña. Tu empresa queda registrada una vez.</p></div></div>
@@ -74,7 +74,7 @@
   .cats .ch{width:18px;height:18px;color:var(--hint);flex:none}
 </style>
 <section class="cats"><div class="wrap">
-  <h2 class="cl">Qué tenemos</h2>
+  <h2>Qué tenemos</h2>
   <p class="sub">Tocá una categoría para ver los equipos.</p>
   <ul id="cats"></ul>
 </div></section>
