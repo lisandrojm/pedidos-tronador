@@ -74,7 +74,7 @@
 </div></section>
 
 <style>
-  .ov{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:7;display:none;align-items:center;justify-content:center;padding:20px}
+  .ov{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:9;display:none;align-items:center;justify-content:center;padding:20px}
   .ov.show{display:flex}
   .sheet{background:var(--panel);border:1px solid var(--line);border-radius:18px;width:100%;max-width:560px;max-height:86vh;display:flex;flex-direction:column;overflow:hidden}
   .sheet .hd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 20px;border-bottom:1px solid var(--line)}
@@ -100,6 +100,7 @@
 
 <style>
   .fab{position:fixed;right:16px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:6}
+  body.modal .fab,body.modal .bottom,body.modal .top{visibility:hidden}
   .fab a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.45);background:#25d366;color:#fff}
   .fab a svg{width:26px;height:26px}
   .bottom{position:fixed;left:0;right:0;bottom:0;z-index:7;background:rgba(15,17,23,.92);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:14px 20px calc(14px + env(safe-area-inset-bottom))}
@@ -127,9 +128,9 @@
     const c = CAT[Number(b.dataset.i)];
     $('ovT').textContent = c.t;
     $('ovB').innerHTML = c.items.map(p => '<div class="prod">' + (p.f ? '<div class="ph"><img src="' + foto(p.f) + '" alt="" loading="lazy" onerror="this.parentNode.className=\'ph none\';this.remove()"></div>' : '<div class="ph none">sin foto</div>') + '<div><h3>' + enc(p.m) + '</h3><p>' + enc(p.d) + '</p></div></div>').join('');
-    $('ov').classList.add('show'); $('ovB').scrollTop = 0; document.body.style.overflow = 'hidden';
+    $('ov').classList.add('show'); $('ovB').scrollTop = 0; document.body.style.overflow = 'hidden'; document.body.classList.add('modal');
   });
-  const cerrar = () => { $('ov').classList.remove('show'); document.body.style.overflow = ''; };
+  const cerrar = () => { $('ov').classList.remove('show'); document.body.style.overflow = ''; document.body.classList.remove('modal'); };
   $('ovX').onclick = cerrar;
   $('ov').addEventListener('click', e => { if (e.target === $('ov')) cerrar(); });
   addEventListener('keydown', e => { if (e.key === 'Escape') cerrar(); });
