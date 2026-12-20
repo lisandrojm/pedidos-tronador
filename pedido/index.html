@@ -22,7 +22,7 @@ iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
     if (!d || !d.tron) return;
     if (e.source !== app.contentWindow) return;   // solo nuestro formulario
     try {
-      if (d.tron === 'getToken') e.source.postMessage({ tron: 'token', token: localStorage.getItem(K) || '', home: new URL('../', location.href).href, nuevo: /[?&]nuevo=1/.test(location.search) }, '*');
+      if (d.tron === 'getToken') e.source.postMessage({ tron: 'token', token: localStorage.getItem(K) || '', home: new URL('../', location.href).href, nuevo: /[?&]nuevo=1/.test(location.search), login: /[?&]login=1/.test(location.search) }, '*');
       else if (d.tron === 'setToken') localStorage.setItem(K, d.token || '');
       else if (d.tron === 'delToken') localStorage.removeItem(K);
     } catch (x) {}
