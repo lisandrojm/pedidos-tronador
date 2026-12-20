@@ -20,7 +20,8 @@ iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
   addEventListener('message', function (e) {
     var d = e.data;
     if (!d || !d.tron) return;
-    if (!/(^|\.)script\.google(usercontent)?\.com$/.test(new URL(e.origin).hostname)) return;   // solo nuestro formulario
+    var hn = ''; try { hn = new URL(e.origin).hostname; } catch (x) { return; }
+    if (!/\.googleusercontent\.com$/.test(hn) && !/(^|\.)script\.google\.com$/.test(hn)) return;   // solo nuestro formulario
     try {
       if (d.tron === 'getToken') e.source.postMessage({ tron: 'token', token: localStorage.getItem(K) || '', home: new URL('../', location.href).href, nuevo: /[?&]nuevo=1/.test(location.search), login: /[?&]login=1/.test(location.search) }, '*');
       else if (d.tron === 'setToken') localStorage.setItem(K, d.token || '');
